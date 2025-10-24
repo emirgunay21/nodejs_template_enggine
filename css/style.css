@@ -1,0 +1,3247 @@
+body {
+  display: flex;
+  flex-direction: column; 
+  align-items: center;
+  
+}
+.containerhome{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.navbarcontainer{
+    width: 100%;
+    height: 88px;
+    display: flex;
+    border-bottom: 1px solid #B5B5B5;
+    justify-content: center;
+    align-items: center;
+}
+.navbar{
+    width: 100%;
+    height: 88px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+.Breadcrumbs{
+    width: 1120px;
+    height: 104px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 16px;
+}
+.navbarsearch{
+    width: 372px;
+    height: 56px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    border-radius: 8px;
+    background-color: #F5F5F5;
+    box-sizing: border-box;
+}
+.navbarlinks{
+    width: 351px;
+    height: 88px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbaricons{
+    width: 144px;
+    height: 32px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.topbanner{
+    width: 100%;
+    height: 769px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #211C24;
+}
+.topbannertop{
+    width: 343px;
+    height: 344px;
+    margin-top: 88px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+.topbannerbottom{
+    width: 343px;
+    height: 289px;
+    margin-top: 48px;
+    justify-content: center;
+    align-items: center;
+}
+.productbanner{
+    width: auto;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.productbannerleft{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.productbannertop{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;    
+}
+.productbannerbottom{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;    
+}
+.productbannerright{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;   
+}
+.productbannercard{
+    width: 375px;
+    height: 375px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.productbannercardone{
+    width: 100%;
+    height: 375px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.productbannercardtwo{
+    width: 100%;
+    height: 375px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.productbannercardthree{
+    width: 100%;
+    height: 375px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.productbannercardfour{
+    width: 100%;
+    height: 375px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.product-text{
+    width: 343px;
+    height: 72px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-top: 24px;
+    margin-bottom: 40px;
+}
+.category{
+    width: 100%;
+    height: 624px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.categorycard{
+    width: 163px;
+    height: 128px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #EDEDED;
+    border-radius: 15px;
+}
+.categorytop{
+    width: 343px;
+    height: 32px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.categorybottom{
+    width: 343px;
+    height: 420px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+}
+.productsection{
+    width: 100%;
+    height: 1632px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.productsectiontop{
+    width: 343px;
+    height: 32px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.productsectionbottom{
+    width: 343px;
+    height: 1460px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.bannerslider{
+    width: 375px;
+    height: 712px;
+    border: 2px solid brown;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #F9F9F9;
+}
+.bannerslidertop{
+    width: 371px;
+    height: 390px;
+    border: 2px solid red;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+}
+.bannersliderbottom{
+    width: 311px;
+    height: 208px;
+    border: 2px solid green;
+    margin-top: 54px;
+    align-items: center;
+    text-align: center;
+}
+.discountsection{
+    width: 100%;
+    height: 896px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+}
+.discounttop{
+    width: 343px;
+    height: 32px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    font-size: 24px;
+}
+.discountbottom{
+    width: 343px;
+    height: 720px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+.discountbottomtop{
+    width: 343px;
+    height: 352px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.discountbottombottom{
+    width: 343px;
+    height: 352px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.productcarddescription h4 {
+  display: -webkit-box;       
+  -webkit-line-clamp: 2;      
+  -webkit-box-orient: vertical;
+  overflow: hidden;           
+  text-overflow: ellipsis;    
+  word-break: break-word;     
+  margin: 0;
+}
+.productList{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+
+}
+.productcard{
+    width: 164px;
+    height: 352px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #F6F6F6;
+    border-radius: 9px;
+    padding: 24px 16px 24px 16px;
+    box-sizing: border-box;
+    gap: 12px;
+}
+
+.productcardtop{
+    width: 140px;
+    height: 32px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.productcardphoto{
+    width: 104px;
+    height: 104px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.productcardphoto img{
+    width: 100%;
+    height: 100%;
+}
+.productcarddescription{
+    width: 140px;
+    height: 152px;
+    font-size: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    gap: 16px;
+}
+.buybutton{
+    width: 140px;
+    height: 48px;
+    background-color: black;
+    color: white;
+    border-radius: 8px;
+}
+.bottombanner{
+    width: 100%;
+    height: 440px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    text-align: center;
+    background-color: #2E2E2E;
+}
+.bottombanner{
+    width: 100%;
+    height: 440px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.bottombannercontent{
+    width: 343px;
+    height: 232px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+.bottombannertitle{
+    width: 343px;
+    height: 136px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+.containerproductspage{
+    width: 100%;
+    height: 2666px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.productpage{
+    width: 344px;
+    height: 1763px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-evenly;
+    gap: 30px;
+}
+.productpagetop{
+    width: 344px;
+    height: 56px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+.filtersleft{
+    width: 164px;
+    height: 56px;
+    display: flex;
+    border: 2px solid #D4D4D4;
+    border-radius: 8px;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+}
+.filtersright{
+    width: 164px;
+    height: 56px;
+    display: flex;
+    border: 2px solid #D4D4D4;
+    border-radius: 8px;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+}
+.productpagebottom{
+    width: 344px;
+    height: 1571px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    text-align: center;
+}
+.productsresult{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 24px; 
+}
+.productsresulttype{
+    width: 344px;
+    height: 16px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    text-align: center;
+}
+.productsresultgrid{
+    width: 100%;
+    height: 1456px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 8px;
+}
+.productsresultpagination{
+    width: 100%;
+    height: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.containerproductpagefilters{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.productpageletf{
+    width: 256px;
+    height: 760px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+}
+.shippingpaymentcard {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  opacity: 0.5;
+}
+
+.shippingpaymentcard.selected {
+  opacity: 1;
+}
+
+.shippingpaymentcard img {
+  margin-right: 10px;
+}
+
+.shippingpaymentcardtext p,
+.shippingpaymentcarddate p {
+  margin: 0;
+}
+
+.productpagecontent{
+    width: 343px;
+    height: 1456px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 24px;
+}
+.productpagebutton{
+    width: 341px;
+    height: 48px;
+}
+.productpagebutton{
+    width: 341;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.productfiltertitle{
+    width: 343px;
+    height: 32px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 16px;
+}
+.productprice{
+    width: 341px;
+    height: 172px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+}
+.productpriceselect{
+    width: 341px;
+    height: 72px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.productpricefromto{
+    width: 341px;
+    height: 72px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.productpricefromtolist{
+    width: 341px;
+    height: 24px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    color: #A7A7A7;
+}
+.productpricefromtocount{
+    width: 341px;
+    height: 40px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.productpricefromtocountbox1{
+    width: 106px;
+    height: 40px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    border: 0.5px solid #9F9F9F;
+}
+.productpricefromtocountbox2{
+    width: 106px;
+    height: 40px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    border: 0.5px solid #9F9F9F;
+}
+.productpricebrand{
+    width: 341px;
+    height: 408px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.productpricebrandbottom{
+    width: 341px;
+    height: 336px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+}
+.productpricebrandscontainer{
+    width: 315px;
+    height: 336px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+.productpricebrands{
+    width: 315px;
+    height: 280px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.brand-item{
+    width: 315px;
+    height: 24px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.productpricebrandsearch{
+    width: 315px;
+    height: 40px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    color: #F5F5F5;
+    background-color: #F5F5F5;
+    border-radius: 8px;
+}
+.productpricebrandscroll{
+    width: 2px;
+    height: 336px;
+}
+.productpricelast{
+    width: 341px;
+    height: 244px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+}
+.productfiltericon{
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+}
+.productfiltertitletype{
+    width: 288px;
+    height: 32px;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 1%;
+}
+.productheading{
+    width: 341px;
+    height: 47px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 0.5px solid #B5B5B5;   
+}
+.productheadingtype{
+    color: #000000;
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: 3%;
+}
+.productheadingphoto{
+    width: 24px;
+    height: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.productpriceselect{
+    width: 341px;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+.productpricefromto{
+    width: 341px;
+    height: 72px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.productpricescroll{
+    width: 341px;
+    height: 12px;
+}
+.productsresultgrid .productcard:nth-child(9) {
+    display: none;
+}
+.containerproductdetails{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.productmaininfo{
+    width: 343px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 48px;
+}
+.productphoto{
+    width: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+.productphototop{
+    width: 264px;
+    height: 330px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0px;
+}
+.productphotobottom{
+    width: 343px;
+    height: 66px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.productinfo{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+}
+.productinfotitle{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 24px;
+}
+.productinfos{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+}
+.productinfotext{
+    width: 341px;
+    height: 72px;
+    font-size: 14px; 
+    color: #6C6C6C; 
+    line-height: 24px;
+    margin: 0px; 
+}
+.productinfocolorselect{
+    width: 341px;
+    height: 32px;
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    align-items: center;
+    gap: 8px;
+}
+.productinfomemory{
+    width: 341px;
+    height: 48px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.productinfomemorybox{
+    width: 80px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.productinfodetail{
+    width: 341px;
+    height: 208px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+.productinfodetailcard{
+    width: 166px;
+    height: 64px;
+    background-color: #F4F4F4;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    border-radius: 7px;
+    gap: 8px;
+}
+.productinfodetailcardphoto{
+    width: 24px;
+    height: 24px;
+}
+.productinfodetailcardtitle{
+    width: 104px;
+    height: 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    text-align: center;
+    line-height: 16px; 
+    margin: 0px;
+}
+.productinfobuttons{
+    width: 341px;
+    height: 128px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 16px;
+}
+.productinfobuttonsbox{
+    width: 341px;
+    height: 56px;
+}
+.productinfoicons{
+    width: 341px;
+    height: 120px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 32px;
+}
+.productinfoiconcard{
+    width: 92px;
+    height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    gap: 16px;
+}
+.productinfoiconsphoto{
+    width: 56px;
+    height: 56px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #F6F6F6;
+    border-radius: 11px;
+}
+.productinfoiconstitle{
+    width: 79px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.productdetailscontent{
+    width: 375px;
+    height: 1280px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #FAFAFA;
+    padding: 40px 16px 40px 16px;
+}
+.productdetails{
+    width: 295px;
+    height: 1200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    padding: 48px 24px 48px 24px;
+    gap: 32px;
+}
+.productdetailstitle{
+    width: 295px;
+    height: 32px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.productdetailstype{
+    width: 295px;
+    height: 312px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: left;
+}
+.productdetailsmiddle{
+    width: 295px;
+    height: 616px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.screen{
+    width: 295px;
+    height: 448px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.cpu{
+    width: 295px;
+    height: 128px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.spec-item{
+    width: 295px;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-bottom: 0.5px solid #CDCDCD;
+    padding-bottom: 8px;
+}
+.spec-item p {
+    margin: 0;
+    padding: 0;
+}
+.productreviewmain{
+    width: 375px;
+    height: 2268px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.productreviews{
+    width: 375px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 32px;
+    padding: 40px 16px 40px 16px;
+}
+.productreviewstop{
+    width: 344px;
+    height: 580px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 48px;
+}
+.reviewstitle{
+    width: 344px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+}
+.overrallrating{
+    width: 344px;
+    height: 388px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.overrallratingtop{
+    width: 344px;
+    height: 152px;
+    background-color: #FAFAFA;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+.scorerate{
+    width: 132px;
+    height: 88px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 16px;
+}
+.stars{
+    width: 132px;
+    height: 24px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3px;
+}
+.overrallratingbottom{
+    width: 344px;
+    height: 176px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.reviewsfield{
+    width: 344px;
+    height: 64px;
+    border: 2px solid #CECECE;
+    border-radius: 7px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.rating-container {
+    width: 344px;
+    height: 176px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.rating-row {
+    width: 344px;
+    height: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.label {
+    width: 116px;
+    font-size: 16px;
+    text-align: left;
+    color: #000000;
+    font-size: 18px;
+}
+.bar-container {
+    width: 176px;
+    height: 5px;
+    border-radius: 16px;
+    overflow: hidden;
+}
+.bar-fill {
+    height: 100%;
+    background-color: #FFB547;
+    border-radius: 16px;
+}
+.score {
+    width: 30px;
+    font-size: 16px;
+    text-align: right;
+    opacity: 40%;
+}
+.productreviewsbottom {
+  width: 344px;
+  height: 1576px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+.review{
+    width: 344px;
+    height: auto;
+    display: flex;
+    background-color: #FAFAFA;
+    justify-content: center;
+    align-items: flex-start;
+    border-radius: 10px;
+    gap: 19px;
+}
+.reviewphoto {
+    width: 56px;
+    height: 100%;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    margin: 24px 0px auto 16px;
+}
+.reviewcontent{
+    width: 225px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 24px 28px 24px 0px;
+}
+.reviewcontentphoto{
+    width: 245px;
+    height: 88px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+.reviewcontenttop{
+    width: 225px;
+    height: 56px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.reviewcontentuser{
+    width: 225px;
+    height: 24px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+.reviewcontentstars{
+    width: 225px;
+    height: 24px;
+    display: flex;
+    justify-content: left;
+}
+.productrelated{
+    width: 344px;
+    height: 896px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.productrelatedtop{
+    width: 344px;
+    height: 32px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.productrelatedbottom{
+    width: 344px;
+    height: 720px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    gap:16px;
+}
+.containershoppingcard{
+    width: 100%;
+    height: 2335px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.shoppingcardcontainer{
+    width: 375px;
+    height: 1432;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.shoppingcardcontent{
+    width: 375px;
+    height: 1432px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+.shoppingcardleft{
+    width: 341px;
+    height: 655px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.shoppingcardleftcontainer{
+    width: 341px;
+    height: 656px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+.shoppingcardlist{
+    width: 341px;
+    height: 592px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+.shoppingcardtitle{
+    width: 341px;
+    height: 24px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    font-size: 24px;
+    line-height: 24px;
+}
+.shoppingcard{
+    width: 341px;
+    height: 152px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+.shoppingcardphoto{
+    width: 90px;
+    height: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.shoppingcontent{
+    width: 236px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.shoppingdescription{
+    width: 236px;
+    height: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    line-height: 24px;
+    gap: 8px;
+}
+.shopproductname{
+    width: 236px;
+    height: 48px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.shopproductid{
+    width: 236px;
+    height: 24px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.shopcomponent{
+    width: 236px;
+    height: 32px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+}
+.shopcomponentminusplus{
+    width: 104px;
+    height: 32px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+.shoppingcardright{
+    width: 341px;
+    height: 656px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #EBEBEB;
+    border-radius: 10px;
+    gap: 40px;
+}
+.ordertitle{
+    width: 309px;
+    height: 16px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    font-size: 20px;
+    line-height: 16px;
+    letter-spacing: 0%;
+}
+.ordersummarycontent{
+    width: 309px;
+    height: 488px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 48px;
+}
+.ordercontent{
+    width: 309px;
+    height: 384px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 24px;
+}
+.ordercontentcode{
+    width: 309px;
+    height: 192px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 24px;
+}
+.ordercontentcodebox{
+    width: 309px;
+    height: 64px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    border: 0.5px solid #9F9F9F;
+    border-radius: 7px;
+    color: #FFFFFF;
+}
+.ordercontentprice{
+    width: 309px;
+    height: 168px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+.ordersubtotal{
+    width: 309px;
+    height: 32px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.orderdiscount{
+    width: 309px;
+    height: 80px;
+}
+.ordertax{
+    width: 309px;
+    height: 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+.ordertax{
+    width: 309px;
+    height: 72px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.ordertax1{
+    width: 309px;
+    height: 32px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.ordertax2{
+    width: 309px;
+    height: 32px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.ordertotal{
+    width: 309px;
+    height: 32px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.productcount{
+    width: 40px;
+    height: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 4px;
+    border: 0.5px solid #D9D9D9;
+}
+.productpricecount{
+    width: 62px;
+    height: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    line-height: 32px;
+    letter-spacing: 3%;
+}
+.productbutton{
+    width: 24px;
+    height: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.devider {
+    width: 341px;
+    height: 0;
+    border: 0.5px solid #A3A3A3;
+    margin: 0;
+}
+.deviderdashed {
+    width: 159px;
+    height: 1px;
+    background: repeating-linear-gradient(
+        to right,
+        #000000,
+        #000000 5px,
+        #E6E6E6 5px,
+        #E6E6E6 10px
+    );
+    margin: 0;
+}
+.productpanel{
+    width: 236px;
+    height: 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+}
+.containerstepone{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.steponecontainer{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.steponesteps{
+    width: 373px;
+    height: 104px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    box-sizing: border-box;
+    align-items: center;
+    padding: 32px 16px 32px 16px;
+    gap: 21px;
+}
+.step1{
+    width: 160px;
+    height: 40px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+.step2{
+    width: 160px;
+    height: 40px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+.step3{
+    width: 160px;
+    height: 40px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+.steptext{
+    width: 128px;
+    height: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+.shippingmethod{
+    width: 373px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    box-sizing: border-box;
+}
+.shippingtitle{
+    width: 341px;
+    height: 24px;
+}
+.shippingmethodcontent{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 64px;
+}
+.shippingaddresscard{
+    width: 341px;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background-color: #F6F6F6;
+    border-radius: 7px;
+}
+.shippingaddresscardcontent{
+    width: 100%;
+    height: auto;
+    display: flex;
+    box-sizing: border-box;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    gap: 16px;
+}
+.shippingaddresscardcontenttitletag{
+    width: 181px;
+    height: 24px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 24px;
+}
+.shippingaddresscardcontenttag{
+    width: 51px;
+    height: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #000000;
+    border-radius: 4px;
+    padding: 2px 8px 2px 8px;
+    gap: 4px;
+}
+.shippingaddresscardcontenttop{
+    width: 221px;
+    height: 24px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+.shippingaddresscardcontentinfo{
+    width: 221px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 8px;
+}
+.shippingaddresscardinfotitle{
+    width: 181px;
+    height: auto;
+    display: flex;
+}
+.shippingaddresscardinfophone{
+    width: 181px;
+    height: auto;
+}
+.shippingaddresscardactions{
+    width: 72px;
+    height: 24px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+}
+.shippingmethodlist{
+    width: 341px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+}
+.shippingmethodlistes{
+    width: 341px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 48px;
+}
+.shippinglineiconlist{
+    width: 341px;
+    height: 48px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+.shippingaddresslist{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;   
+}
+.shippingmethodnewline{
+    width: 341px;
+    height: 48px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+.shippingmethodlinetext{
+    width: 188px;
+    height: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.shippingmethodlineicon{
+    width: 341px;
+    height: 24px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.shippingmethodbuttons{
+    width: 341px;
+    height: 64px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 24px;
+}
+.shippingmethodbackbutton{
+    width: 159px;
+    height: 64px;
+}
+.shippingmethodnextbutton{
+    width: 159px;
+    height: 64px;
+}
+.addressselect{
+    width: 341px;
+    height: 536px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.addresslist{
+    width: 341px;
+    height: 480px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-top: 32px;
+}
+.addresses{
+    width: 341px;
+    height: 384px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 24px;
+}
+.addresscard{
+    width: 341px;
+    height: 192px;
+    background-color: #F6F6F6;
+    border-radius: 7px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.addresscardleft{
+    width: 221px;
+    width: 144px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.addresscardlefttop{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+.addressadd{
+    width: 341px;
+    height: 48px;
+}
+.buttons{
+    width: 341px;
+    height: 64px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 64px;
+}
+
+.footer{
+    width: 100%;
+    height: 815px;
+    background-color: #000000;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    text-align: center;
+}
+.footercontent{
+    width: 311px;
+    height: 662px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+}
+.footertop{
+    width: 311px;
+    height: 86px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.footermiddle{
+    width: 311px;
+    height: 544px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.footermiddletop{
+    width: 311px;
+    height: 256px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 8px;
+}
+.footermiddlebottom{
+    width: 311px;
+    height: 256px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 8px;
+}
+.footer-text{
+    width: 311px;
+    height: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.footericons{
+    width: 173px;
+    height: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+.socialicon{
+    width: 24px;
+    height: 24px;
+    display: flex;
+    justify-content: center;
+}
+.darkbutton{
+    width: 100%;
+    height: 100%;
+    font-size: 14px;
+    background-color: #000000;
+    color: #FFFFFF;
+    border-radius: 8px;
+}
+.whitebutton{
+    width: 100%;
+    height: 100%;
+    font-size: 14px;
+    background-color: #FFFFFF;
+    color: #000000;
+    border-radius: 8px;    
+}
+.containersteptwo{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.steptwocontent{
+    width: 375px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.shippingmethodpayment{
+    width: 375px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.shippingmethodpaymentcontent{
+    width: 375px;
+    height: 768px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 48px 16px 48px 16px;
+}
+.shippingmethodpaymenttop{
+    width: 343px;
+    height: 568px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+}
+.shippingmethodpaymenttitle{
+    width: 343px;
+    height: 24px;
+}
+.shippingpaymentcardtext{
+    width: 148px;
+    height: 88px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 8px;
+}
+.shippingpaymentcarddate{
+    width: 148px;
+    height: 24px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.shippingpaymentmethod{
+    width: 343px;
+    height: 512px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+.shippingmethodpaymentbuttons{
+    width: 343px;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+}
+.shippingpaymentcard{
+    width: 343px;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #D1D1D8;
+    border-radius: 11px;
+}
+.containerstepthree{
+    width: 373px;
+    height: 1755px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.stepthreecontainer{
+    width: 373px;
+    height: 800px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 24px 160px 72px 160px;
+}
+.stepthreesummarycontent{
+    width: 373px;
+    height: 800px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 32px 24px 32px 24px;
+    gap: 24px;
+}
+.stepthreepaymentcontent{
+    width: 373px;
+    height: 704px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 48px;
+}
+.paymentdetails{
+    width: 341px;
+    height: 518px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 48px;
+}
+.paymentdetailstitle{
+    width: 341px;
+    height: 72px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 24px;
+}
+.paymentdetailstitlebar{
+    width: 341px;
+    height: 32px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 56px;
+}
+.paymentdetailscreditcard{
+    width: 341px;
+    height: 176px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+.paymentdetailscreditcardnumber{
+    width: 341px;
+    height: 176px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+.cardholdername{
+    width: 341px;
+    height: 48px;
+    display: flex;
+    justify-content: flex-start;
+    border: 0.5px solid #CECECE;
+    border-radius: 7px;
+}
+.cardnumber{
+    width: 341px;
+    height: 48px;
+    display: flex;
+    justify-content: flex-start;
+    border: 0.5px solid #CECECE;
+    border-radius: 7px;
+}
+.cardexpdatecvv{
+    width: 341px;
+    height: 48px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+.expdate{
+    width: 162px;
+    height: 48px;
+    display: flex;
+    justify-content: flex-start;
+    border: 0.5px solid #CECECE;
+    border-radius: 7px;
+}
+.cardcvv{
+    width: 162px;
+    height: 48px;
+    display: flex;
+    justify-content: flex-start;
+    border: 0.5px solid #CECECE;
+    border-radius: 7px;
+}
+.paymentcheckbox{
+    width: 341px;
+    height: 24px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 8px;
+}
+.paymenttbuttons{
+    width: 341px;
+    height: 64px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 23px;
+}
+.paymenttbuttonsback{
+    width: 159px;
+    height: 64px;
+}
+.paymenttbuttonspay{
+    width: 159px;
+    height: 64px;
+}
+.stepthreesummarycontent{
+    width: 512px;
+    height: 704px;
+}
+.stepthreesummarycontent{
+    width: 512px;
+    height: 704px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #EBEBEB;
+    border-radius: 10px;
+    gap: 24px;
+}
+.stepthreesummarytitle{
+    width: 464px;
+    height: 16px;
+    display: flex;
+    align-items: center;
+}
+.stepthreesummarylist{
+    width: 464px;
+    height: 248px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+.stepthreesummaryproductcard{
+    width: 464px;
+    height: 72px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background-color: #F6F6F6;
+    border-radius: 13px;
+    gap: 16px;
+}
+.stepthreesummaryproductcarddetail{
+    width: 392px;
+    height: 24px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.stepthreesummaryaddresssubtotal{
+    width: 464px;
+    height: 328px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+}
+.stepthreesummarytotal{
+    width: 464px;
+    height: 168px;
+}
+.stepthreesummarytotal .ordercontentprice{
+    width: 464px;
+    height: 32px;
+}
+.stepthreesummarytotal .ordersubtotal{
+    width: 464px;
+    height: 32px;
+}
+.stepthreesummarytotal .ordertax{
+    width: 464px;
+    height: 72px;
+}
+.stepthreesummarytotal .ordertax1{
+    width: 464px;
+    height: 32px;
+}
+.stepthreesummarytotal .ordertax2{
+    width: 464px;
+    height: 32px;
+}
+.stepthreesummarytotal .ordertotal{
+    width: 464px;
+    height: 32px;
+}
+.stepthreesummaryaddress{
+    width: 464px;
+    height: 136px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+.stepthreesummaryaddresstop{
+    width: 464px;
+    height: 72px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.stepthreesummaryaddressbottom{
+    width: 464px;
+    height: 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.productslidercontainer{
+    width: 100%;
+    height: 712px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-top: 56px;
+}
+.productslider{
+    width: 375px;
+    height: 712px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #F9F9F9;
+    gap: 48px;
+}
+.sliderdescription{
+    width: 311px;
+    height: 208px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 16px;
+}
+.sliderdot{
+    width: 59px;
+    height: 8px;
+    margin-bottom: 56px;
+}
+.productslidercontainer .productslider :nth-child(1){
+    background-color: white;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (min-width: 768px) {
+
+    .navbar{
+        max-width: 1120px;
+    }
+    .navbar button{
+        display: none;
+    }
+    .navbarcontainer{
+        width: 100%;
+        height: 88px;
+    }
+    .topbanner {
+        width: 100%;
+        height: 632px;
+        flex-direction: row;
+        justify-content: space-evenly;
+    }
+    .topbannertop{
+        width: 100%;
+        max-width: 714px;
+        height: 256px;
+        align-items: left;
+        text-align: left;
+        margin: 0px;
+    }
+    .topbannerbottom {
+        width: 100%;
+        max-width: 406px;
+        height: 632px;
+        display: flex;
+        justify-content: center;
+        margin: 0px;
+    }
+    .productbanner{
+        width: 100%;
+        height: 600px;
+        flex-direction: row;
+    }
+    .productbannerleft{
+        width: 50%;
+        height: 600px;
+    }
+    .productbannerright{
+        width: 50%;
+        height: 600px;
+    }
+    .productbannerright button {
+        display: none;
+    }
+    .productbannertop{
+        width: 100%;
+        height: 100%;
+        flex-direction: row;
+        order: 1;
+    }
+    .productbannerbottom{
+        width: 100%;
+        height: 100%;
+        order: 0;
+    }
+    .productbannercardone{
+        width: 100%;
+        height: 100%;
+        flex-direction: row;
+    }
+    .productbannercardtwo{
+        width: 100%;
+        height: 100%;
+        flex-direction: row;
+    }
+    .productbannercardone img {
+        width: 100%;
+        height: 100%;
+    }
+    .productbannercardtwo img {
+        width: 100%;
+        height: 100%;
+    }
+    .productbannercardthree{
+        width: 100%;
+        height: 100%;
+        flex-direction: row;
+    }
+    .productbannercardfour{
+        width: 100%;
+        height: 100%;
+        flex-direction: row;
+    }
+    .product-text{
+        display: flex;
+        align-items: left;
+    }
+    .category{
+        width: 100%;
+        height: 352px;
+    }
+    .categorytop{
+        width: 100%;
+        max-width: 1120px;
+        height: 32px;
+    }
+    .categorybottom{
+        width: 100%;   
+        max-width: 1120px; 
+        height: 100%;
+        max-height: 128px;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    .productsection {
+        width: 100%;
+        height: 1056px;
+    }
+    .productsectiontop{
+        width: 1120px;
+        height: 32px;
+        justify-content: flex-start;
+        gap: 32px;
+    }
+    .productsectionbottom{
+        width: 1120px;
+        height: 880px;
+        flex-direction: column;
+        align-items: center;
+    }
+    .productcard{
+        width: 268px;
+        height: 432px;        
+    }
+    .productcardtop{
+        width: 236px;
+    }
+    .productcardphoto {
+        width: 160px;
+        height: 160px;
+    }
+    .productcarddescription{
+        width: 236px;
+        height: 160px;
+    }
+    .productcarddescription button {
+        width: 183px;
+        height: 48px;
+    }
+    .discountsection{
+        width: 100%;
+        height: 656px;
+        gap: 32px;
+    }
+    .discounttop{
+        width: 100%;
+        max-width: 1120px;
+        height: 32px;  
+        font-size: 24px;
+    }
+    .discountbottom{
+        width: 100%;
+        max-width: 1120px;
+        height: 432px;
+        flex-direction: column;
+    }
+    .bottombanner{
+        width: 100%;
+        height: 448px;
+    }   
+    .bottombannercontent{
+        width: 491px;
+        height: 200px;
+    }
+    .footer{
+        width: 100%;
+        height: 504px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 24px;
+    }
+    .footercontent{
+        width: 100%;
+        height: 256px;
+        max-width: 1120px;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+    .footertop{
+        width: 384px;
+        height: 95px;
+        display: flex;
+        justify-content: space-between;
+        align-items: left;
+    }
+    .footermiddle{
+        width: 623px;
+        height: 256px;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    .footermiddletop{
+        width: 50%;
+        height: 256px;
+        display: flex;
+    }
+    .footermiddlebottom{
+        width: 50%;
+        height: 256px;
+        justify-content: space-between;
+    }
+    .footer-text h3,p {
+        display: flex;
+        justify-content: flex-start;
+    }
+    .footericons {
+        width: 1120px;
+        height: 16px;
+        justify-content: left;
+        gap: 16px;
+    }
+    .socialicon{
+        width: 16px;
+        height: 16px;
+    }
+    .productpage{
+        width: 1120px;
+        height: 1480px;
+        margin: 24px 160px 56px 160px;
+    }
+    .productpagetop{
+        display: none;
+    }
+    .productpagebottom{
+        width: 1120px;
+        height: 1480px;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 32px;
+    }
+    .productpageaccordion{
+        justify-content: flex-start;
+    }
+    .productsresultgrid{
+        width: 831px;
+        height: 1344px;
+        gap: 16px;
+    }
+    .productsresult{
+        width: 100%;
+        height: 1344px;
+    }
+    .productsresulttype{
+        width: 831px;
+        height: 1344px;
+    }
+    .productsresultgrid .productcard:nth-child(9) {
+        display: flex;
+    }
+    .productsresultpagination{
+        margin-top: 24px;
+    }
+    .productrelated{
+        width: 1120px;
+        height: 496px;
+        gap: 32px;
+        padding: 80px 160px 80px 160px;
+    }
+    .productrelatedtop{
+        width: 100%;
+        max-width: 1120px;
+    }
+    .productrelatedbottom{
+        width: 1120px;
+        height: 432px;
+        flex-direction: row;
+    }
+    .productreviewmain{
+        width: 100%;
+        max-width: 1120px;
+        height: 100%;
+        max-width: 1336px;
+    }
+    .productreviews{
+        width: 100%;
+        height: 100%;
+        max-height: 1336px;
+        padding: 88px 160px 88px 160px;
+    }
+    .productreviewstop{
+        width: 100%;
+        height: 100%;
+        max-width: 1120px;
+        max-height: 384px;
+    }
+    .reviewstitle{
+        width: 100%;
+        max-width: 1120px;
+    }
+    .overrallrating{
+        width: 100%;
+        max-width: 1120px;
+        flex-direction: row;
+    }
+    .overrallratingtop{
+        width: 184px;
+        height: 192px;
+        flex-direction: column;
+    }
+    .overrallratingbottom{
+        width: 100%;
+        max-width: 876px;
+        height: 176px;
+    }
+    .rating-container{
+        width: 876px;
+    }
+    .rating-row{
+        width: 876px;
+    }
+    .bar-container{
+        width: 100%;
+        max-width: 664px;
+    }
+    .productreviewsbottom{
+        width: 100%;
+        height: 100%;
+        max-height: 800px;
+        max-width: 1120px;
+    }
+    .productreviewsbottom > .review:nth-child(4) {
+        display: none;
+    }
+    .reviewsfield{
+        width: 100%;
+        max-width: 1120px;
+    }
+    .review{
+        width: 100%;
+    }
+    .reviewcontent{
+        width: 100%;
+        max-width: 1000px;
+    }
+    .reviewcontenttop{
+        width: 100%;
+    }
+    .reviewcontentstars{
+        width: 100%;
+    }
+    .reviewcontentuser{
+        width: 100%;
+    }
+    .productmaininfo{
+        width: 100%;
+        max-width: 1440px;
+        height: 100%;
+        max-height: 896px;
+        flex-direction: row;
+        padding: 112px;
+        gap: 48px;
+        
+    }
+    .productphoto{
+        width: 100%;
+        height: 100%;
+        max-width: 536px;
+        max-height: 516px;
+        flex-direction: row;
+        gap: 48px;
+    }
+    .productphototop{
+        width: 413px;
+        height: 516px;
+        order: 1;
+    }
+    .productphotobottom{
+        width: 100%;
+        height: 100%;
+        max-width: 75px;
+        max-height: 444px;
+        flex-direction: column;
+        order: 0;
+        gap: 24px;
+    }
+    .productinfo{
+        width: 100%;
+        max-width: 536px;
+        height: 100%;
+        max-height: 672px;
+        gap: 32px;
+    }
+    .productinfotitle{
+        width: 100%;
+    }
+    .productinfos{
+        width: 100%;
+        height: 100%;
+    }
+    .productinfotext{
+        width: 100%;
+    }
+    .productinfocolorselect{
+        width: 100%;
+    }
+    .productinfomemory{
+        width: 100%;
+    }
+    .productinfobuttons{
+        width: 100%;
+        flex-direction: row;
+    }
+    .productinfomemorybox{
+        width: 122px;
+        height: 48px;
+    }
+    .productinfobuttonsbox{
+        width: 260px;
+    }
+    .productinfodetail{
+        width: 100%;
+        height: 144px;
+    }
+    .productinfodetailcard{
+        width: 168px;
+        height: 64px;
+    }
+    .productinfoicons{
+        width: 100%;
+        height: 100%;
+        max-height: 56px;
+    }
+    .productinfoiconcard{
+        width: 100%;
+        height: 56px;
+        flex-direction: row;
+    }
+    .productdetailscontent{
+        width: 100%;
+        height: 100%;
+        max-height: 4728px;
+        padding: 80px 160px 80px 160px;
+    }
+    .productdetails{
+        width: 100%;
+        max-width: 1120px;
+        height: 100%;
+        max-height: 984px;
+    }
+    .productdetailstitle{
+        width: 100%;
+        max-width: 1040px;
+    }
+    .productdetailstype{
+        width: 100%;
+        max-width: 1040px;
+        height: 100%;
+        max-height: 96px;
+    }
+    .productdetailsmiddle{
+        width: 100%;
+        max-width: 1040px;
+    }
+    .screen{
+        width: 100%;
+        max-width: 1040px;
+    }
+    .spec-item{
+        width: 100%;
+        max-width: 1040px;
+    }
+    .cpu{
+        width: 100%;
+        max-width: 1040px;
+    }
+    .productpricebrand{
+        width: 256px;
+        height: 400px;
+    }
+    .productpricebrandtop{
+        width: 256px;
+        height: 48px;
+    }
+    .productheading{
+        width: 256px;
+        height: 48px;
+    }
+    .productpricebrandbottom{
+        width: 256px;
+        height: 336px;
+    }
+    .productpricebrandscontainer{
+        width: 256px;
+        height: 336px;
+    }
+    .productpricebrandsearch{
+        width: 256px;
+        height: 40px;
+    }
+    .productpricebrands{
+        width: 256px;
+        height: 280px;
+    }
+    .brand-item{
+        width: 256px;
+        height: 24px;
+    }
+    .containerproductspage{
+        width: 100%;
+        height: 100%;
+    }
+    .productpricebrandbottom .productpricebrandscroll{
+        display: none;
+    }
+    .containershoppingcard{
+        width: 100%;
+        height: 100%;
+        max-height: 1472px;
+    }
+    .shoppingcardcontent{
+        width: 1120px;
+        height: 656px;
+        max-width: 1120px;
+        max-height: 656px;
+        flex-direction: row;
+        gap: 48px;
+    }
+    .shoppingcardcontainer{
+        width: 100%;
+        height: 100%;
+        padding: 112px 160px 112px 160px;
+        max-width: 1120px;
+        max-height: 656px;
+    }
+    .shoppingcardleft{
+        width: 536px;
+        height: 656px;
+        justify-content: flex-start;
+    }
+    .shoppingcardright{
+        width: 100%;
+        height: 100%;
+        max-width: 536px;
+        max-height: 656px;
+    }
+    .shoppingcardtitle{
+        width: 100%;
+    }
+    .shoppingcardlist{
+        width: 100%;
+    }
+    .shoppingcard{
+        width: 100%;
+        height: 122px;
+    }
+    .devider{
+        width: 100%;
+    }
+    .shoppingcontent{
+        width: 100%;
+        height: 100%;
+        max-width: 431px;
+        max-height: 80px;
+        flex-direction: row;
+    }
+    .shoppingdescription{
+        width: 200px;
+        height: 100%;
+    }
+    .shopcomponent{
+        width: 100%;
+        height: 100%;
+        max-width: 238px;
+        max-height: 32px;
+    }
+    .shoppingcardright{
+        width: 536px;
+        height: 656px;
+    }
+    .shoppingcardleftcontainer{
+        width: 536px;
+        height: 590px;
+    }
+    .shopproductname{
+        width: 100%;
+        height: 100%;
+    }
+    .shopproductid{
+        width: 100%;
+        height: 100%;
+    }
+    .containerstepone{
+        width: 100%;
+        height: 100%;
+    }
+    .steponecontainer{
+        width: 100%;
+
+    }
+    .steponesteps{
+        width: 100%;
+        height: 40px;
+        max-width: 1440px;
+        padding: 72px 160px 72px 160px;
+        gap: 320px;
+    }
+    .shippingmethod{
+        width: 100%;
+        height: 100%;
+        max-width: 1440px;
+        max-height: 688px;
+        box-sizing: border-box;
+    }
+    .shippingmethodcontent{
+        width: 1120px;
+        height: 592px;
+        gap: 64px;
+    }
+    .shippingtitle{
+        width: 100%;
+    }
+    .shippingmethodlist{
+        width: 100%;
+        height: 100%;
+        max-height: 464px;
+    }
+    .shippingmethodlistes{
+        width: 100%;
+        height: 100%;
+        max-height: 408px;
+    }
+    .shippingmethodbackbutton{
+        width: 207px;
+        height: 64px;
+    }
+    .shippingmethodnextbutton{
+        width: 207px;
+        height: 64px;
+    }
+    .shippingaddresslist{
+        width: 100%;
+        height: 100%;
+        max-height: 312px;
+    }
+    .shippingaddresscard{
+        width: 100%;
+        height: 100%;
+    }
+    .shippingaddresscardcontent{
+        width: 100%;
+        height: 100%;
+        max-width: 1000px;
+        max-height: 96px;
+    }
+    .shippingaddresscardcontenttop{
+        width: 100%;
+        height: 100%;
+        max-width: 1000px;
+        max-height: 24px;
+    }
+    .shippingaddresscardcontenttitletag{
+        width: 100%;
+        height: 100%;
+        max-width: 1000px;
+        max-height: 24px;
+    }
+    .shippingaddresscardcontentinfo{
+        width: 100%;
+        height: 100%;
+        max-width: 1000px;
+        max-height: 56px;
+    }
+    .shippingaddresscardinfotitle{
+        width: 100%;
+        height: 100%;
+        max-width: 1000px;
+        max-height: 56px;
+    }
+    .shippingaddresscardinfophone{
+        width: 100%;
+        height: 100%;
+        max-width: 1000px;
+        max-height: 56px;
+    }
+    .shippingmethodbuttons{
+        width: 100%;
+        height: 100%;
+        max-height: 64px;
+        display: flex;
+        justify-content: flex-end;
+    }
+    .shippinglineiconlist{
+        width: 100%;
+        height: 100%;
+        max-height: 48px;
+    }
+    .shippingmethodlineicon{
+        width: 100%;
+    }
+    .deviderdashed{
+        width: 100%;
+    }
+    .containersteptwo{
+        max-height: 1464px;
+    }
+    .steptwocontent{
+        width: 100%;
+        height: 100%;
+        max-width: 1440px;
+        max-height: 700px;
+    }
+    .shippingmethodpayment{
+        width: 100%;
+        height: 100%;
+        max-width: 1120px;
+        max-height: 600px;
+        padding: 48px 160px 48px 160px;
+    }
+    .shippingmethodpaymentcontent{
+        width: 100%;
+        height: 100%;
+        max-width: 1120px;
+        max-height: 592px;
+        gap: 224px;
+    }
+    .shippingmethodpaymenttop{
+        width: 100%;
+        max-width: 1120px;
+        max-height: 304px;
+    }
+    .shippingmethodpaymentbuttons{
+        width: 100%;
+        height: 100%;
+        max-width: 1120px;
+        max-height: 64px;
+        justify-content: flex-end;
+    }
+    .shippingmethodpaymenttitle{
+        width: 100%;
+        height: 100%;
+        max-width: 1120px;
+        max-height: 24px;
+    }
+    .shippingpaymentmethod{
+        width: 100%;
+        height: 100%;
+        max-width: 1120px;
+        max-height: 248px;
+    }
+    .shippingpaymentcard{
+        width: 100%;
+        height: 100%;
+        max-width: 1120px;
+        max-height: 72px;
+    }
+    .shippingpaymentcardtext{
+        width: 100%;
+        height: 100%;
+        max-width: 981px;
+        max-height: 24px;
+        flex-direction: row;
+    }
+    .shippingpaymentcarddate{
+        width: 100%;
+        height: 100%;
+        max-width: 91px;
+        max-height: 24px;
+    }
+    .containerstepthree{
+        width: 100%;
+        height: 100%;
+        max-height: 1576px;
+    }
+    .stepthreecontainer{
+        width: 100%;
+        height: 100%;
+        max-width: 1440px;
+        max-height: 800px;
+        flex-direction: row;
+        padding: 24px 160px 72px 160px;
+        gap: 96px;
+    }
+    .stepthreepaymentcontent{
+        width: 100%;
+        max-width: 512px;
+        max-height: 704px;
+    }
+    .paymentdetails{
+        width: 100%;
+        height: 100%;
+        max-width: 512px;
+        max-height: 518px;
+    }
+    .paymentdetailstitle{
+        width: 100%;
+        height: 100%;
+        max-height: 72px;
+    }
+    .paymentdetailstitlebar{
+        width: 100%;
+        height: 100%;
+        max-height: 32px;
+    }
+    .paymentdetailscreditcard {
+        width: 100%;
+        height: 100%;
+        max-height: 190px;
+    }
+    .paymentdetailscreditcardnumber{
+        width: 100%;
+        height: 100%;
+        max-width: 512px;
+        max-height: 176px;
+    }
+    .cardholdername{
+        width: 100%;
+        height: 100%;
+        max-width: 512px;
+        max-height: 48px;
+    }
+    .cardnumber{
+        width: 100%;
+        height: 100%;
+        max-width: 512px;
+        max-height: 48px;
+    }
+    .cardexpdatecvv{
+        width: 100%;
+        height: 100%;
+        max-width: 512px;
+        max-height: 48px;
+    }
+    .expdate{
+        width: 100%;
+        height: 100%;
+        max-width: 248px;
+        max-height: 48px;
+    }
+    .cardcvv{
+        width: 100%;
+        height: 100%;
+        max-width: 248px;
+        max-height: 48px;
+    }
+    .paymentcheckbox{
+        width: 100%;
+        height: 100%;
+        max-width: 512px;
+        max-height: 24px;
+    }
+    .paymenttbuttons{
+        width: 100%;
+        height: 100%;
+        max-width: 512px;
+        max-height: 64px;
+    }
+    .paymenttbuttonsback{
+        width: 100%;
+        height: 100%;
+        max-width: 244px;
+        max-height: 64px;
+    }
+    .paymenttbuttonspay{
+        width: 100%;
+        height: 100%;
+        max-width: 244px;
+        max-height: 64px;
+    }
+    .footertop{
+        align-items: flex-start;
+        text-align: start;
+    }
+    .footer-text {
+        justify-content: flex-start;
+        text-align: left;
+    }
+    .productslidercontainer{
+        width: 100%;
+        height: 100%;
+        max-width: 1440px;
+        max-height: 640px;
+    }
+    .buybutton{
+        width: 183px;
+        height: 48px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .navbarsearch {
+        display: none;
+    }
+    .navbarlinks {
+        display: none;
+    }
+    .navbaricons {
+        display: none;
+    }
+    .productmaininfo{
+        margin-top: 40px;
+    }
+    .Breadcrumbs{
+        display: none;
+    }
+    .productpageletf{
+        display: none;
+    }
+    .containerstepone .step3{
+        display: none;
+    }
+    .containersteptwo .steponesteps .step1{
+        display: none;
+    }
+    .containersteptwo{
+        max-height: 1755px;
+    }
+    .containerstepthree .steponesteps .step1{
+        display: none;
+    }
+    .stepthreesummarycontent{
+        display: none;
+    }
+    .containerstepthree{
+        width: 100%;
+        height: 100%;
+    }
+        .productslidercontainer .productslider:nth-of-type(1) {
+        display: none;
+    }
+        .productslidercontainer .productslider:nth-of-type(3) {
+        display: none;
+    }
+        .productslidercontainer .productslider:nth-of-type(4) {
+        display: none;
+    }
+}

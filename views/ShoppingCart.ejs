@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShoppingCart</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="containershoppingcard">
+        <div class="navbarcontainer">
+            <div class="navbar">
+                <img style="width: 65px; height: 22px; margin-left: 16px;" src="photo/logo.svg" />
+                <button style="margin-right: 24px;">
+                    <img style="width: 40px; height: 40px;" src="photo/Burger.png" />
+                </button>
+                <div class="navbarsearch">
+                    <img style="width: 24px; height: 24px; margin-left: 16px;" src="photo/Search.png" alt="">
+                    <input type="text"
+                        style="margin-left: 8px; border: none; background-color: #F5F5F5; color: #656565;"
+                        value="Search">
+                </div>
+                <div class="navbarlinks">
+                    <a href="Home.html">Home</a>
+                    <a href="ProductDetails.html">Product Details</a>
+                    <a href="ProductPageFilters.html">Product Page Filters</a>
+                    <a href="ProductsPage.html">Product Page</a>
+                    <a href="ShoppingCart.html">Shopping Cart</a>
+                    <a href="Step1.html">Step 1</a>
+                    <a href="Step2.html">Step 2</a>
+                    <a href="Step3.html">Step 3</a>
+                </div>
+                <div class="navbaricons">
+                    <img src="photo/Favorites.png" alt="">
+                    <img src="photo/Cart.png" alt="">
+                    <img src="photo/User.png" alt="">
+                </div>
+            </div>
+        </div>
+        <div class="shoppingcardcontainer">
+            <div class="shoppingcardcontent">
+                <div class="shoppingcardleft">
+                    <div class="shoppingcardleftcontainer">
+                        <div class="shoppingcardtitle">
+                            <h4>Shopping Cart</h4>
+                        </div>
+                        <div class="shoppingcardlist"></div>
+                    </div>
+                </div>
+                <div class="shoppingcardright">
+                    <div class="ordertitle">
+                        <h4 style="margin: 0px;">Order Summary</h4>
+                    </div>
+                    <div class="ordersummarycontent">
+                        <div class="ordercontent">
+                            <div class="ordercontentcode">
+                                <div class="orderdiscount">
+                                    <p style="font-size: 14px; color: #545454; margin: 8px 0px 8px 0px; ">Discount code
+                                        / Promo code</p>
+                                    <div class="ordercontentcodebox">
+                                        <input style="width: 293px; height: 24px; border: none; color: #979797;"
+                                            type="text" value="Code">
+                                    </div>
+                                </div>
+                                <div class="orderbonuscard">
+                                    <p style="font-size: 14px; color: #545454; margin: 8px 0px 8px 0px;">Your bonus card
+                                        number</p>
+                                    <div class="ordercontentcodebox">
+                                        <input style="width: 200px; height: 24px; border: none; color: #979797;"
+                                            type="text" value="Enter Card Number">
+                                        <button
+                                            style="width: 76px; height: 32px; border-radius: 6px; background-color: white; font-size: 12px;">Apply</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="ordercontentprice">
+                                <div class="ordersubtotal">
+                                    <p id="subtotal-text" style="font-size: 16px; margin: 0px; color: #000000;">Subtotal
+                                    </p>
+                                    <p id="subtotal" style="font-size: 16px; margin: 0px;">$0</p>
+                                </div>
+                                <div class="ordertax">
+                                    <div class="ordertax1">
+                                        <p style="font-size: 16px; margin: 0px; color: #545454;">Estimated Tax</p>
+                                        <p id="tax" style="font-size: 16px; margin: 0px; color: #545454;">$0</p>
+                                    </div>
+                                    <div class="ordertax2">
+                                        <p id="shipping-text" style="font-size: 16px; margin: 0px; color: #545454;">
+                                            Estimated shipping & Handling</p>
+                                        <p id="shipping" style="font-size: 16px; margin: 0px; color: #545454;">$0</p>
+                                    </div>
+                                </div>
+                                <div class="ordertotal">
+                                    <p style="font-size: 16px; margin: 0px; color: #000000;">Total</p>
+                                    <p id="total" style="font-size: 16px; margin: 0px;">$0</p>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div style="width: 309px; height: 56px;">
+                            <button class="darkbutton" onclick="window.location.href='http:/Step1.html'" >Checkout</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer">
+            <div class="footercontent">
+                <div class="footertop">
+                    <img src="photo/Logo Vector.png">
+                    <p style="margin: 0px; font-size: 14px; color: #CFCFCF; line-height: 171%;">We are a residential
+                        interior design firm located in Portland. Our boutique-studio offers more than</p>
+                </div>
+                <div class="footermiddle">
+                    <div class="footermiddletop">
+                        <div class="footer-text">
+                            <h3 style=" margin: 0px; font-size: 16px; color: #FFFFFF;">Services</h3>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Bonus Program</p>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Gift Card</p>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Credit and payment</p>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Service contracts</p>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Non*cash account</p>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Payment</p>
+                        </div>
+                    </div>
+                    <div class="footermiddlebottom">
+                        <div class="footer-text">
+                            <h3 style=" margin: 0px; font-size: 16px; color: #FFFFFF;">Assistance to the buyer</h3>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Find an order</p>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Terms of delivery</p>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Exchange and return of goods</p>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Guarantee</p>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Frequently asked questions</p>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Terms of use of the site</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footericons">
+                <div class="socialicon">
+                    <img style="width: 100px; height: 100%;" src="photo/Twitter.png" alt="">
+                </div>
+                <div class="socialicon">
+                    <img style="width: 100px; height: 100%;" src="photo/Facebook.png" alt="">
+                </div>
+                <div class="socialicon">
+                    <img style="width: 100px; height: 100%;" src="photo/Tiktok.png" alt="">
+                </div>
+                <div class="socialicon">
+                    <img style="width: 100px; height: 100%;" src="photo/Instagram.png" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const cart = JSON.parse(localStorage.getItem('cart')) || {};
+        const shoppingCardList = document.querySelector('.shoppingcardlist');
+
+        if (Object.keys(cart).length === 0) {
+            shoppingCardList.innerHTML = "<p>Sepetiniz boş.</p>";
+            return;
+        }
+        function updateCartUI(cart) {
+            localStorage.setItem('cart', JSON.stringify(cart));
+
+            let subtotal = 0;
+            for (const productId in cart) {
+                subtotal += cart[productId].price * cart[productId].quantity;
+            }
+
+            const tax = subtotal * 0.02;
+            const shipping = subtotal > 0 ? 29 : 0;
+            const total = subtotal + tax + shipping;
+
+            document.getElementById('subtotal').textContent = `$${subtotal.toFixed(2)}`;
+            document.getElementById('tax').textContent = `$${tax.toFixed(2)}`;
+            document.getElementById('shipping').textContent = `$${shipping.toFixed(2)}`;
+            document.getElementById('total').textContent = `$${total.toFixed(2)}`;
+
+            if (Object.keys(cart).length === 0) {
+                shoppingCardList.innerHTML = "<p>Sepetiniz boş.</p>";
+            }
+        }
+
+        Object.keys(cart).forEach((productId, index) => {
+            const item = cart[productId];
+
+            const shoppingCard = document.createElement('div');
+            shoppingCard.classList.add('shoppingcard');
+
+            const shoppingCardPhoto = document.createElement('div');
+            shoppingCardPhoto.classList.add('shoppingcardphoto');
+            const img = document.createElement('img');
+            img.src = item.image || 'photo/ProductImage.png';
+            img.alt = item.title;
+            img.style.width = "90px";
+            img.style.height = "90px";
+            img.style.objectFit = "cover";
+            shoppingCardPhoto.appendChild(img);
+
+            const shoppingContent = document.createElement('div');
+            shoppingContent.classList.add('shoppingcontent');
+
+            const shoppingDescription = document.createElement('div');
+            shoppingDescription.classList.add('shoppingdescription');
+
+            const shopProductName = document.createElement('div');
+            shopProductName.classList.add('shopproductname');
+            const strongName = document.createElement('strong');
+            strongName.style.fontSize = "16px";
+            strongName.style.margin = "0px";
+            strongName.textContent = item.title;
+            shopProductName.appendChild(strongName);
+
+            const shopProductId = document.createElement('div');
+            shopProductId.classList.add('shopproductid');
+            const pId = document.createElement('p');
+            pId.style.fontSize = "14px";
+            pId.style.margin = "0px";
+            pId.textContent = `#${productId}`;
+            shopProductId.appendChild(pId);
+
+            shoppingDescription.appendChild(shopProductName);
+            shoppingDescription.appendChild(shopProductId);
+
+            const shopComponent = document.createElement('div');
+            shopComponent.classList.add('shopcomponent');
+
+            const shopComponentMinusPlus = document.createElement('div');
+            shopComponentMinusPlus.classList.add('shopcomponentminusplus');
+
+            const btnMinus = document.createElement('div');
+            btnMinus.classList.add('productbutton');
+            const imgMinus = document.createElement('img');
+            imgMinus.src = "photo/No Edit.png";
+            imgMinus.alt = "Decrease quantity";
+            btnMinus.appendChild(imgMinus);
+
+            const productCount = document.createElement('div');
+            productCount.classList.add('productcount');
+            const pCount = document.createElement('p');
+            pCount.style.fontSize = "16px";
+            pCount.style.margin = "0px";
+            pCount.textContent = item.quantity;
+            productCount.appendChild(pCount);
+
+            const btnPlus = document.createElement('div');
+            btnPlus.classList.add('productbutton');
+            const imgPlus = document.createElement('img');
+            imgPlus.src = "photo/Edit.png";
+            imgPlus.alt = "Increase quantity";
+            btnPlus.appendChild(imgPlus);
+
+            shopComponentMinusPlus.appendChild(btnMinus);
+            shopComponentMinusPlus.appendChild(productCount);
+            shopComponentMinusPlus.appendChild(btnPlus);
+
+            const productPriceCount = document.createElement('div');
+            productPriceCount.classList.add('productpricecount');
+            const pPrice = document.createElement('p');
+            pPrice.style.margin = "0px";
+            const totalPrice = (item.price * item.quantity).toFixed(2);
+            pPrice.textContent = `$${totalPrice}`;
+            productPriceCount.appendChild(pPrice);
+
+            const btnRemove = document.createElement('div');
+            btnRemove.classList.add('productbutton');
+            const imgRemove = document.createElement('img');
+            imgRemove.src = "photo/Close.png";
+            imgRemove.alt = "Remove item";
+            btnRemove.appendChild(imgRemove);
+
+            btnMinus.addEventListener('click', () => {
+                if (item.quantity > 1) {
+                    item.quantity -= 1;
+                    pCount.textContent = item.quantity;
+                    pPrice.textContent = `$${(item.price * item.quantity).toFixed(2)}`;
+                } else {
+                    delete cart[productId];
+                    shoppingCard.remove();
+                }
+                updateCartUI(cart);
+            });
+
+            btnPlus.addEventListener('click', () => {
+                item.quantity += 1;
+                pCount.textContent = item.quantity;
+                pPrice.textContent = `$${(item.price * item.quantity).toFixed(2)}`;
+                updateCartUI(cart);
+            });
+
+            btnRemove.addEventListener('click', () => {
+                delete cart[productId];
+                shoppingCard.remove();
+                updateCartUI(cart);
+            });
+
+            shopComponent.appendChild(shopComponentMinusPlus);
+            shopComponent.appendChild(productPriceCount);
+            shopComponent.appendChild(btnRemove);
+
+            shoppingContent.appendChild(shoppingDescription);
+            shoppingContent.appendChild(shopComponent);
+
+            shoppingCard.appendChild(shoppingCardPhoto);
+            shoppingCard.appendChild(shoppingContent);
+
+            shoppingCardList.appendChild(shoppingCard);
+
+            if (index < Object.keys(cart).length - 1) {
+                const divider = document.createElement('div');
+                divider.classList.add('devider');
+                shoppingCardList.appendChild(divider);
+            }
+        });
+
+        updateCartUI(cart);
+    });
+</script>
+
+</body>
+
+</html>

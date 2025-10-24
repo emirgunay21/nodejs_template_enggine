@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Step3</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="containerstepthree">
+        <div class="navbarcontainer">
+            <div class="navbar">
+                <img style="width: 65px; height: 22px; margin-left: 16px;" src="photo/logo.svg" />
+                <button style="margin-right: 24px;">
+                    <img style="width: 40px; height: 40px;" src="photo/Burger.png" />
+                </button>
+                <div class="navbarsearch">
+                    <img style="width: 24px; height: 24px; margin-left: 16px;" src="photo/Search.png" alt="">
+                    <input type="text"
+                        style="margin-left: 8px; border: none; background-color: #F5F5F5; color: #656565;"
+                        value="Search">
+                </div>
+                <div class="navbarlinks">
+                    <a href="Home.html">Home</a>
+                    <a href="ProductDetails.html">Product Details</a>
+                    <a href="ProductPageFilters.html">Product Page Filters</a>
+                    <a href="ProductsPage.html">Product Page</a>
+                    <a href="ShoppingCart.html">Shopping Cart</a>
+                    <a href="Step1.html">Step 1</a>
+                    <a href="Step2.html">Step 2</a>
+                    <a href="Step3.html">Step 3</a>
+                </div>
+                <div class="navbaricons">
+                    <img src="photo/Favorites.png" alt="">
+                    <img src="photo/Cart.png" alt="">
+                    <img src="photo/User.png" alt="">
+                </div>
+            </div>
+        </div>
+        <div class="steponesteps">
+            <div class="step1">
+                <img src="photo/Location1.png" alt="">
+                <div class="steptext">
+                    <p style="font-size: 14px; margin: 0px; color: #B2B2B2;;">Step 1</p>
+                    <p style="font-size: 19px; margin: 0px; color: #B2B2B2;;">Address</p>
+                </div>
+            </div>
+            <div class="step2">
+                <img src="photo/Shipping.png" alt="">
+                <div class="steptext">
+                    <p style="font-size: 14px; margin: 0px; color: #B2B2B2;">Step 2</p>
+                    <p style="font-size: 19px; margin: 0px; color: #B2B2B2;">Shipping</p>
+                </div>
+            </div>
+            <div class="step3">
+                <img src="photo/Payment1.png" alt="">
+                <div class="steptext">
+                    <p style="font-size: 14px; margin: 0px; color: #000000;">Step 3</p>
+                    <p style="font-size: 19px; margin: 0px; color: #000000;">Payment</p>
+                </div>
+            </div>
+        </div>
+        <div class="stepthreecontainer">
+            <div class="stepthreesummarycontent">
+                <div class="stepthreesummarytitle">
+                    <strong style="font-size: 20px;">Summary</strong>
+                </div>
+                <div class="stepthreesummarylist" id="step3SummaryList">
+
+                </div>
+                <div class="stepthreesummaryaddresssubtotal">
+                    <div class="stepthreesummaryaddress">
+                        <div class="stepthreesummaryaddresstop">
+                            <div class="stepthreesummaryaddressadd">
+                                <p style="margin: 0px; font-size: 14px; color: #545454;">Address</p>
+                            </div>
+                            <div class="stepthreesummaryaddresstopadd">
+                                <p style="margin: 0px; font-size: 16px;">1131 Dusty Townline, Jacksonville, TX 40322</p>
+                            </div>
+                        </div>
+                        <div class="stepthreesummaryaddressbottom">
+                            <div class="stepthreesummaryaddressbottomtop">
+                                <p style="margin: 0px; font-size: 14px;color: #545454;">Shipment method</p>
+                            </div>
+                            <div class="stepthreesummaryaddressbottombottom">
+                                <p id="selectedShippingMethod" style="margin: 0px; font-size: 16px;">Free</p>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="stepthreesummarytotal">
+                        <div class="ordercontentprice">
+                            <div class="ordersubtotal">
+                                <p style="font-size: 16px; margin: 0px; color: #000000;">Subtotal</p>
+                                <p id="step3Subtotal" style="font-size: 16px; margin: 0px;">$0</p>
+                            </div>
+                            <div class="ordertax">
+                                <div class="ordertax1">
+                                    <p style="font-size: 16px; margin: 0px; color: #545454;">Estimated Tax</p>
+                                    <p id="step3Tax" style="font-size: 16px; margin: 0px; color: #545454;">$0</p>
+                                </div>
+                                <div class="ordertax2">
+                                    <p style="font-size: 16px; margin: 0px; color: #545454;">Estimated shipping &
+                                        Handling</p>
+                                    <p id="step3Shipping" style="font-size: 16px; margin: 0px; color: #545454;">$29.00</p>
+                                </div>
+                            </div>
+                            <div class="ordertotal">
+                                <p style="font-size: 16px; margin: 0px; color: #000000;">Total</p>
+                                <p id="step3Total" style="font-size: 16px; margin: 0px;">$0</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="stepthreepaymentcontent">
+                <div class="paymentdetails">
+                    <div class="paymentdetailstitle">
+                        <strong style="font-size: 20px; margin: 0;">Payment</strong>
+                        <div class="paymentdetailstitlebar">
+                            <p
+                                style="border-bottom: 1px solid black; padding-top: 8px; padding-bottom: 8px; margin: 0;">
+                                Credit Card</p>
+                            <p style="margin: 0;">Paypal</p>
+                            <p style="margin: 0;">PayPal Credit</p>
+                        </div>
+                    </div>
+                    <div class="paymentdetailscreditcard">
+                        <img src="photo/Credit Card.png" alt="">
+                    </div>
+                    <div class="paymentdetailscreditcardnumber">
+                        <div class="cardholdername">
+                            <input type="text" style="font-size: 14px; border: none; padding: 12px 16px 12px 16px;"
+                                placeholder="Cardholder Name">
+                        </div>
+                        <div class="cardnumber">
+                            <input style="font-size: 14px; border: none; padding: 12px 16px 12px 16px;;" type="text"
+                                placeholder="Card Number">
+                        </div>
+                        <div class="cardexpdatecvv">
+                            <div class="expdate">
+                                <input style="font-size: 14px; border: none; padding: 12px 16px 12px 16px;;" type="text"
+                                    placeholder="Exp Date">
+                            </div>
+                            <div class="cardcvv">
+                                <input style="font-size: 14px; border: none; padding: 12px 16px 12px 16px;;" type="text"
+                                    placeholder="CVV">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="paymentcheckbox">
+                    <img src="photo/Done_round.png" alt="">
+                    <p style="margin: 0px;">Same as billing address</p>
+                </div>
+                <div class="paymenttbuttons">
+                    <div class="paymenttbuttonsback">
+                        <button class="whitebutton" onclick="window.location.href='step2.html'">Back</button>
+                    </div>
+                    <div class="paymenttbuttonspay">
+                        <button class="darkbutton">Pay</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer">
+            <div class="footercontent">
+                <div class="footertop">
+                    <img src="photo/Logo Vector.png">
+                    <p style="margin: 0px; font-size: 14px; color: #CFCFCF; line-height: 171%;">We are a residential
+                        interior design firm located in Portland. Our boutique-studio offers more than</p>
+                </div>
+                <div class="footermiddle">
+                    <div class="footermiddletop">
+                        <div class="footer-text">
+                            <h3 style=" margin: 0px; font-size: 16px; color: #FFFFFF;">Services</h3>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Bonus Program</p>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Gift Card</p>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Credit and payment</p>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Service contracts</p>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Non*cash account</p>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Payment</p>
+                        </div>
+                    </div>
+                    <div class="footermiddlebottom">
+                        <div class="footer-text">
+                            <h3 style=" margin: 0px; font-size: 16px; color: #FFFFFF;">Assistance to the buyer</h3>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Find an order</p>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Terms of delivery</p>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Exchange and return of goods</p>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Guarantee</p>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Frequently asked questions</p>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Terms of use of the site</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footericons">
+                <div class="socialicon">
+                    <img style="width: 100px; height: 100%;" src="photo/Twitter.png" alt="">
+                </div>
+                <div class="socialicon">
+                    <img style="width: 100px; height: 100%;" src="photo/Facebook.png" alt="">
+                </div>
+                <div class="socialicon">
+                    <img style="width: 100px; height: 100%;" src="photo/Tiktok.png" alt="">
+                </div>
+                <div class="socialicon">
+                    <img style="width: 100px; height: 100%;" src="photo/Instagram.png" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const selectedShipping = JSON.parse(localStorage.getItem('selectedShipping'));
+            const shippingEl = document.getElementById('selectedShippingMethod');
+
+            if (selectedShipping && shippingEl) {
+                shippingEl.textContent = `${selectedShipping.type} - ${selectedShipping.desc} (${selectedShipping.date})`;
+                console.log('Shipping yüklendi:', selectedShipping);
+            } else {
+                console.warn('Shipping verisi veya element bulunamadı!');
+            }
+        });
+        document.addEventListener('DOMContentLoaded', () => {
+
+            const cart = JSON.parse(localStorage.getItem('cart')) || {};
+
+            const shippingData = JSON.parse(localStorage.getItem('selectedShipping')) || {};
+            const shippingPrice = shippingData.price || 0;
+
+            let subtotal = 0;
+            Object.keys(cart).forEach(productId => {
+                const item = cart[productId];
+                subtotal += item.price * item.quantity;
+            });
+
+            const tax = subtotal * 0.02;
+
+            const total = subtotal + tax + shippingPrice;
+
+            document.getElementById('step3Subtotal').textContent = `$${subtotal.toFixed(2)}`;
+            document.getElementById('step3Tax').textContent = `$${tax.toFixed(2)}`;
+            document.getElementById('step3Shipping').textContent = `$${shippingPrice.toFixed(2)}`;
+            document.getElementById('step3Total').textContent = `$${total.toFixed(2)}`;
+        });
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const cart = JSON.parse(localStorage.getItem('cart')) || {};
+            const summaryList = document.getElementById('step3SummaryList');
+
+            if (Object.keys(cart).length === 0) {
+                summaryList.innerHTML = "<p>Sepetiniz boş.</p>";
+                return;
+            }
+
+            Object.keys(cart).forEach(productId => {
+                const item = cart[productId];
+
+                const productCard = document.createElement('div');
+                productCard.classList.add('stepthreesummaryproductcard');
+
+                const img = document.createElement('img');
+                img.src = item.image || 'photo/ProductImage.png';
+                img.alt = item.title;
+                img.style.width = "40px";
+                img.style.height = "40px";
+
+                const detail = document.createElement('div');
+                detail.classList.add('stepthreesummaryproductcarddetail');
+
+                const name = document.createElement('p');
+                name.style.width = "319px";
+                name.style.fontSize = "16px";
+                name.textContent = item.title;
+
+                const price = document.createElement('strong');
+                price.textContent = `$${(item.price * item.quantity).toFixed(2)}`;
+
+                detail.appendChild(name);
+                detail.appendChild(price);
+
+                productCard.appendChild(img);
+                productCard.appendChild(detail);
+
+                summaryList.appendChild(productCard);
+            });
+        });
+    </script>
+</body>
+
+</html>

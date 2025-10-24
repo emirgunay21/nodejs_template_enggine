@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProductDetails</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="containerproductdetails">
+        <div class="navbarcontainer">
+            <div class="navbar">
+                <img style="width: 65px; height: 22px; margin-left: 16px;" src="photo/logo.svg" />
+                <button style="margin-right: 24px;">
+                    <img style="width: 40px; height: 40px;" src="photo/Burger.png" />
+                </button>
+                <div class="navbarsearch">
+                    <img style="width: 24px; height: 24px; margin-left: 16px;" src="photo/Search.png" alt="">
+                    <input type="text"
+                        style="margin-left: 8px; border: none; background-color: #F5F5F5; color: #656565;"
+                        value="Search">
+                </div>
+                <div class="navbarlinks">
+                    <a href="Home.html">Home</a>
+                    <a href="ProductDetails.html">Product Details</a>
+                    <a href="ProductPageFilters.html">Product Page Filters</a>
+                    <a href="ProductsPage.html">Product Page</a>
+                    <a href="ShoppingCart.html">Shopping Cart</a>
+                    <a href="Step1.html">Step 1</a>
+                    <a href="Step2.html">Step 2</a>
+                    <a href="Step3.html">Step 3</a>
+                </div>
+                <div class="navbaricons">
+                    <img src="photo/Favorites.png" alt="">
+                    <img src="photo/Cart.png" alt="">
+                    <img src="photo/User.png" alt="">
+                </div>
+            </div>
+        </div>
+        <div class="Breadcrumbs">
+            <p style="color: #A4A4A4;">Home</p>
+            <img src="photo/Arrow.png" alt="">
+            <p id="category" style="color: #A4A4A4;">Category</p>
+            <img src="photo/Arrow.png" alt="">
+            <p style="color: #A4A4A4;">Smartphones</p>
+            <img src="photo/Arrow.png" alt="">
+            <p style="color: #A4A4A4;">Apple</p>
+            <img src="photo/Arrow.png" alt="">
+            <p>iPhone 14 Pro Max</p>
+        </div>
+        <div class="productmaininfo">
+            <div class="productphoto" id="productphoto">
+                <div class="productphototop" id="productphototop"></div>
+                <div class="productphotobottom" id="productphotobottom"></div>
+            </div>
+            <div class="productinfo">
+                <div class="productinfotitle">
+                    <div>
+                        <h2 id="producttitle" style="font-size: 40px; margin: 0px;">Apple iPhone 14 Pro Max</h2>
+                    </div>
+                    <div style="display: flex; flex-direction: row; align-items: center; gap: 16px;">
+                        <p id="productprice" style="margin: 0px; font-size: 32px;">$1399</p>
+                        <p id="discountprice"
+                            style="margin: 0px; font-size: 24px; text-decoration: line-through; opacity: 0.5;">$1499</p>
+                    </div>
+                </div>
+                <div class="productinfos">
+                    <div class="productinfocolorselect">
+                        <p style="margin-right: 24px;">Select color:</p>
+                        <button
+                            style="width: 32px; height: 32px; border: none; border-radius: 50%; background-color: #000000;"></button>
+                        <button
+                            style="width: 32px; height: 32px; border: none; border-radius: 50%; background-color: #781DBC;"></button>
+                        <button
+                            style="width: 32px; height: 32px; border: none; border-radius: 50%; background-color: #E10000;"></button>
+                        <button
+                            style="width: 32px; height: 32px; border: none; border-radius: 50%; background-color: #E1B000;"></button>
+                        <button
+                            style="width: 32px; height: 32px; border: none; border-radius: 50%; background-color: #E8E8E8;"></button>
+                    </div>
+                    <div class="productinfomemory">
+                        <div class="productinfomemorybox">
+                            <button
+                                style="width: 100%; height: 100%; border: 1px solid #D5D5D5; border-radius: 8px; background-color: #FFFFFF; color: #D5D5D5;">128GB</button>
+                        </div>
+                        <div class="productinfomemorybox">
+                            <button
+                                style="width: 100%; height: 100%; border: 1px solid #D5D5D5; border-radius: 8px; background-color: #FFFFFF; color: #6F6F6F;">128GB</button>
+                        </div>
+                        <div class="productinfomemorybox">
+                            <button
+                                style="width: 100%; height: 100%; border: 1px solid #D5D5D5; border-radius: 8px; background-color: #FFFFFF; color: #6F6F6F;">128GB</button>
+                        </div>
+                        <div class="productinfomemorybox">
+                            <button
+                                style="width: 100%; height: 100%; border: 1px solid #000000; border-radius: 8px; background-color: #FFFFFF; color: #000000;">128GB</button>
+                        </div>
+                    </div>
+                    <div class="productinfodetail">
+                        <div class="productinfodetailcard">
+                            <div class="productinfodetailcardphoto">
+                                <img src="photo/Screensize.png">
+                            </div>
+                            <div class="productinfodetailcardtitle">
+                                <span style="font-size: SF Pro Display; margin: 0px; font-size: 16px;">Screen size <br>
+                                    <span
+                                        style="font-size: SF Pro Display; margin: 0px; font-size: 14px; display: flex; justify-content: fl;">6.7"</span>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="productinfodetailcard">
+                            <div class="productinfodetailcardphoto">
+                                <img src="photo/smartphone-rotate-2-svgrepo-com 2.png">
+                            </div>
+                            <div class="productinfodetailcardtitle">
+                                <span style="font-size: SF Pro Display; margin: 0px; font-size: 16px;">Screen size <br>
+                                    <span
+                                        style="font-size: SF Pro Display; margin: 0px; font-size: 14px; display: flex; justify-content: fl;">6.7"</span>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="productinfodetailcard">
+                            <div class="productinfodetailcardphoto">
+                                <img src="photo/smartphone-rotate-2-svgrepo-com 2 (1).png">
+                            </div>
+                            <div class="productinfodetailcardtitle">
+                                <span style="font-size: SF Pro Display; margin: 0px; font-size: 16px;">Screen size <br>
+                                    <span
+                                        style="font-size: SF Pro Display; margin: 0px; font-size: 14px; display: flex; justify-content: fl;">6.7"</span>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="productinfodetailcard">
+                            <div class="productinfodetailcardphoto">
+                                <img src="photo/smartphone-rotate-2-svgrepo-com 2 (2).png">
+                            </div>
+                            <div class="productinfodetailcardtitle">
+                                <span style="font-size: SF Pro Display; margin: 0px; font-size: 16px;">Screen size <br>
+                                    <span
+                                        style="font-size: SF Pro Display; margin: 0px; font-size: 14px; display: flex; justify-content: fl;">6.7"</span>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="productinfodetailcard">
+                            <div class="productinfodetailcardphoto">
+                                <img src="photo/smartphone-rotate-2-svgrepo-com 2 (3).png">
+                            </div>
+                            <div class="productinfodetailcardtitle">
+                                <span style="font-size: SF Pro Display; margin: 0px; font-size: 16px;">Screen size <br>
+                                    <span
+                                        style="font-size: SF Pro Display; margin: 0px; font-size: 14px; display: flex; justify-content: fl;">6.7"</span>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="productinfodetailcard">
+                            <div class="productinfodetailcardphoto">
+                                <img src="photo/smartphone-rotate-2-svgrepo-com 2 (4).png">
+                            </div>
+                            <div class="productinfodetailcardtitle">
+                                <span style="font-size: SF Pro Display; margin: 0px; font-size: 16px;">Screen size <br>
+                                    <span
+                                        style="font-size: SF Pro Display; margin: 0px; font-size: 14px; display: flex; justify-content: fl;">6.7"</span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="productinfotext">
+                        <p id="description" style="margin: 0px;">Enhanced capabilities thanks toan enlarged display of
+                            6.7 inchesand work
+                            without rechargingthroughout the day. Incredible photosas in weak, yesand in bright
+                            lightusing the new systemwith two cameras more...</p>
+                    </div>
+                </div>
+                <div class="productinfobuttons">
+                    <div class="productinfobuttonsbox">
+                        <button
+                            style="width: 100%; height: 100%; font-size: SF Pro Display; font-size: 16px; background-color: white; border: 1px solid black; border-radius: 6px; color: black;">Add
+                            to Wishlist</button>
+                    </div>
+                    <div class="productinfobuttonsbox">
+                        <button id="addToCartBtn"
+                            style="width: 100%; height: 100%; font-size: SF Pro Display; font-size: 16px; background-color: black; border: 1px solid black; border-radius: 6px; color: white;">Add
+                            to Cart</button>
+                    </div>
+                </div>
+                <div class="productinfoicons">
+                    <div class="productinfoiconcard">
+                        <div class="productinfoiconsphoto">
+                            <img src="photo/delivery-truck-svgrepo-com (1) 1.png">
+                        </div>
+                        <div class="productinfoiconstitle">
+                            <p style="font-size: SF Pro Display; margin: 0px; font-size: 14px; color: #717171; ">Screen
+                                size <br> 6.7"</p>
+                        </div>
+                    </div>
+                    <div class="productinfoiconcard">
+                        <div class="productinfoiconsphoto">
+                            <img src="photo/shop-2-svgrepo-com 2.png">
+                        </div>
+                        <div class="productinfoiconstitle">
+                            <p style="font-size: SF Pro Display; margin: 0px; font-size: 14px; ">In Stock <br> Today</p>
+                        </div>
+                    </div>
+                    <div class="productinfoiconcard">
+                        <div class="productinfoiconsphoto">
+                            <img src="photo/verify.png">
+                        </div>
+                        <div class="productinfoiconstitle">
+                            <p style="font-size: SF Pro Display; margin: 0px; font-size: 14px; ">Guaranteed <br> 1 year
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="productdetailscontent">
+            <div class="productdetails">
+                <div class="productdetailstitle">
+                    <h1 style="font-family: SF Pro Display; font-size: 24px; margin: 0px;">Details</h1>
+                </div>
+                <div class="productdetailstype">
+                    <p id="descriptionMain"
+                        style="width: 100%; height: 100%; line-height: 1.8; font-family: SF Pro Display; font-size: 14px; color: #9D9D9D; margin: 0px; line-height: 24px; ">
+                    </p>
+                </div>
+                <div class="productdetailsmiddle">
+                    <div class="screen">
+                        <div>
+                            <h1
+                                style="width: 100%; height: 24px; margin: 0px; font: 20px; display: flex; align-items: center;">
+                                Screen</h1>
+                        </div>
+                        <div class="spec-item">
+                            <p style="font-size: 16px; text-align: left; letter-spacing: 0%;">Screen diagonal:</p>
+                            <p style="font-size: 15px; text-align: right; letter-spacing: 0%;">6.7"</p>
+                        </div>
+                        <div class="spec-item">
+                            <p style="font-size: 16px; text-align: left; letter-spacing: 0%;">The screen resolution</p>
+                            <p style="font-size: 15px; text-align: right; letter-spacing: 0%;">2796x1290</p>
+                        </div>
+                        <div class="spec-item">
+                            <p style="font-size: 16px; text-align: left; letter-spacing: 0%;">The screen refresh rate
+                            </p>
+                            <p style="font-size: 15px; text-align: right; letter-spacing: 0%;">120 Hz</p>
+                        </div>
+                        <div class="spec-item">
+                            <p style="font-size: 16px; text-align: left; letter-spacing: 0%;">The pixel density</p>
+                            <p style="font-size: 15px; text-align: right; letter-spacing: 0%;">460 ppi</p>
+                        </div>
+                        <div class="spec-item">
+                            <p style="font-size: 16px; text-align: left; letter-spacing: 0%;">Screen type</p>
+                            <p style="font-size: 15px; text-align: right; letter-spacing: 0%;">OLED</p>
+                        </div>
+                        <div class="spec-item">
+                            <p style="font-size: 16px; text-align: left; letter-spacing: 0%;">Additionally</p>
+                            <p style="height: 128px; font-size: 15px; text-align: right; letter-spacing: 0%;">
+                                Dynamic Island <br>
+                                Always-On display <br>
+                                HDR display <br>
+                                True Tone <br>
+                                Wide color (P3) <br>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="cpu">
+                        <h1
+                            style="width: 100%; height: 24px; margin: 0px; font: 20px; display: flex; align-items: center;">
+                            CPU</h1>
+                        <div class="spec-item">
+                            <p style="font-size: 16px; text-align: left; letter-spacing: 0%;">CPU</p>
+                            <p style="font-size: 15px; text-align: right; letter-spacing: 0%;">A16 Bionic</p>
+                        </div>
+                        <div style="border: none;" class="spec-item">
+                            <p style="font-size: 16px; text-align: left; letter-spacing: 0%;">Number of cores</p>
+                            <p style="font-size: 15px; text-align: right; letter-spacing: 0%;">6</p>
+                        </div>
+                    </div>
+                </div>
+                <div style="width: 295px; height: 48px; display: flex; justify-content: center; align-items: center;">
+                    <button
+                        style="width: 208px; height: 48px; display: flex; flex-direction: row; justify-content: center; align-items: center; gap: 8px; background-color: white; border-radius: 8px; border: 1px solid #545454;">View
+                        More <img src="photo/Expand_down_light.png"></button>
+                </div>
+            </div>
+        </div>
+        <div class="productreviewmain">
+            <div class="productreviews">
+                <div class="productreviewstop">
+                    <div class="reviewstitle">
+                        <h1 style="font-size: 24px; margin: 0px;">Reviews</h1>
+                    </div>
+                    <div class="overrallrating">
+                        <div class="overrallratingtop">
+                            <div class="scorerate">
+                                <p style="font-size: 56px; margin: 0px;">4.8</p>
+                                <p style="font-size: 15px; margin: 0px; opacity: 30%;">of 125 reviews</p>
+                            </div>
+                            <div class="stars">
+                                <img src="photo/Star 1.png">
+                                <img src="photo/Star 1.png">
+                                <img src="photo/Star 1.png">
+                                <img src="photo/Star 1.png">
+                                <img src="photo/Star 1.png">
+                            </div>
+                        </div>
+                        <div class="overrallratingbottom">
+                            <div class="rating-container">
+                                <div class="rating-row">
+                                    <div class="label">Excellent</div>
+                                    <div class="bar-container">
+                                        <div class="bar-fill" style="width: 100%;"></div>
+                                    </div>
+                                    <div class="score">100</div>
+                                </div>
+                                <div class="rating-row">
+                                    <div class="label">Good</div>
+                                    <div class="bar-container">
+                                        <div class="bar-fill" style="width: 80%;"></div>
+                                    </div>
+                                    <div class="score">11</div>
+                                </div>
+                                <div class="rating-row">
+                                    <div class="label">Average</div>
+                                    <div class="bar-container">
+                                        <div class="bar-fill" style="width: 50%;"></div>
+                                    </div>
+                                    <div class="score">3</div>
+                                </div>
+                                <div class="rating-row">
+                                    <div class="label">Below Average</div>
+                                    <div class="bar-container">
+                                        <div class="bar-fill" style="width: 25%;"></div>
+                                    </div>
+                                    <div class="score">8</div>
+                                </div>
+                                <div class="rating-row">
+                                    <div class="label">Poor</div>
+                                    <div class="bar-container">
+                                        <div class="bar-fill" style="width: 5%;"></div>
+                                    </div>
+                                    <div class="score">1</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="reviewsfield">
+                        <p style="margin-left: 16px; color: #979797;">Leave Comment</p>
+                    </div>
+                </div>
+                <div class="productreviewsbottom">
+                    <div class="review">
+                        <div class="reviewphoto">
+                            <img style="width: 56px; height: 56px;" src="photo/User Pic.png">
+                        </div>
+                        <div class="reviewcontent">
+                            <div class="reviewcontenttop">
+                                <div class="reviewcontentuser">
+                                    <div>
+                                        <h1 style="margin: 0px; font-size: 17px;">Grace Carey</h1>
+                                    </div>
+                                    <div>
+                                        <p style="margin: 0px; font-size: 14px; opacity: 0.2;">24 January 2023</p>
+                                    </div>
+                                </div>
+                                <div class="reviewcontentstars">
+                                    <img style="width: 24px; height: 24px;" src="photo/Star 1.png">
+                                    <img style="width: 24px; height: 24px;" src="photo/Star 1.png">
+                                    <img style="width: 24px; height: 24px;" src="photo/Star 1.png">
+                                    <img style="width: 24px; height: 24px;" src="photo/Star 1.png">
+                                    <img style="width: 24px; height: 24px;" src="photo/Star 1.png">
+                                </div>
+                            </div>
+                            <div class="reviewcontenttext">
+                                <p style="margin: 0px; color: #7E7E7E; font-size: 15px; line-height: 24px;">I was a bit
+                                    nervous to be buying a secondhand phone from Amazon, but I couldn’t be happier with
+                                    my purchase!! I have a pre-paid data plan so I was worried that this phone wouldn’t
+                                    connect with my data plan, since the new phones don’t have the physical Sim tray
+                                    anymore, but couldn’t have been easier! I bought an Unlocked black iPhone 14 Pro Max
+                                    in excellent condition and everything is PERFECT. It was super easy to set up and
+                                    the phone works and looks great. It truly was in excellent condition. Highly
+                                    recommend!!!🖤</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review">
+                        <div class="reviewphoto">
+                            <img style="width: 56px; height: 56px;" src="photo/User Pic 4.png">
+                        </div>
+                        <div class="reviewcontent">
+                            <div class="reviewcontenttop">
+                                <div class="reviewcontentuser">
+                                    <div>
+                                        <h1 style="margin: 0px; font-size: 17px;">Ronald Richards</h1>
+                                    </div>
+                                    <div>
+                                        <p style="margin: 0px; font-size: 14px; opacity: 0.2;">24 January,2023</p>
+                                    </div>
+                                </div>
+                                <div class="reviewcontentstars">
+                                    <img style="width: 24px; height: 24px;" src="photo/Star 1.png">
+                                    <img style="width: 24px; height: 24px;" src="photo/Star 1.png">
+                                    <img style="width: 24px; height: 24px;" src="photo/Star 1.png">
+                                    <img style="width: 24px; height: 24px;" src="photo/Star 1.png">
+                                    <img style="width: 24px; height: 24px;" src="photo/Star 1.png">
+                                </div>
+                            </div>
+                            <div class="reviewcontenttext">
+                                <p style="margin: 0px; color: #7E7E7E; font-size: 15px; line-height: 24px">This phone
+                                    has 1T storage and is durable. Plus all the new iPhones have a C port! Apple is
+                                    phasing out the current ones! (All about the Benjamin’s) So if you want a phone
+                                    that’s going to last grab an iPhone 14 pro max and get several cords and plugs.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review">
+                        <div class="reviewphoto">
+                            <img style="width: 56px; height: 56px;" src="photo/User Pic (1).png">
+                        </div>
+                        <div class="reviewcontent">
+                            <div class="reviewcontenttop">
+                                <div class="reviewcontentuser">
+                                    <div>
+                                        <h1 style="margin: 0px; font-size: 17px;">Darcy King</h1>
+                                    </div>
+                                    <div>
+                                        <p style="margin: 0px; font-size: 14px; opacity: 0.2;">24 January,2023</p>
+                                    </div>
+                                </div>
+                                <div class="reviewcontentstars">
+                                    <img style="width: 24px; height: 24px;" src="photo/Star 1.png">
+                                    <img style="width: 24px; height: 24px;" src="photo/Star 1.png">
+                                    <img style="width: 24px; height: 24px;" src="photo/Star 1.png">
+                                    <img style="width: 24px; height: 24px;" src="photo/Star 1.png">
+                                    <img style="width: 24px; height: 24px;" src="photo/Star 1.png">
+                                </div>
+                            </div>
+                            <div class="reviewcontenttext">
+                                <p style="margin: 0px; color: #7E7E7E; font-size: 15px; line-height: 24px">I might be
+                                    the only one to say this but the camera is a little funky. Hoping it will change
+                                    with a software update: otherwise, love this phone! Came in great condition</p>
+                            </div>
+                            <div class="reviewcontentphoto">
+                                <img src="photo/Review=Image1.png" alt="">
+                                <img src="photo/Review=Image2.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review">
+                        <div class="reviewphoto">
+                            <img style="width: 56px; height: 56px;" src="photo/User Pic (2).png">
+                        </div>
+                        <div class="reviewcontent">
+                            <div class="reviewcontenttop">
+                                <div class="reviewcontentuser">
+                                    <div>
+                                        <h1 style="margin: 0px; font-size: 17px;">John Malcolm</h1>
+                                    </div>
+                                    <div>
+                                        <p style="margin: 0px;font-size: 14px; opacity: 0.2;">24 January,2023</p>
+                                    </div>
+                                </div>
+                                <div class="reviewcontentstars">
+                                    <img style="width: 24px; height: 24px;" src="photo/Star 1.png">
+                                    <img style="width: 24px; height: 24px;" src="photo/Star 1.png">
+                                    <img style="width: 24px; height: 24px;" src="photo/Star 1.png">
+                                    <img style="width: 24px; height: 24px;" src="photo/Star 1.png">
+                                    <img style="width: 24px; height: 24px;" src="photo/Star 1.png">
+                                </div>
+                            </div>
+                            <div class="reviewcontenttext">
+                                <p style="margin: 0px; color: #7E7E7E; font-size: 15px; line-height: 24px">In
+                                    Washington, it is already difficult to surprise with the opening of a new
+                                    institution, but it is still possible. Especially if it is a True Cost project. Here
+                                    you pay an entrance fee and get meals at cost price. </p>
+                            </div>
+                        </div>
+                    </div>
+                    <button
+                        style="width: 208px; height: 48px; display: flex; flex-direction: row; justify-content: center; align-items: center; gap: 8px; background-color: white; border-radius: 8px; border: 1px solid #545454;">View
+                        More <img src="photo/Expand_down_light.png"></button>
+                </div>
+            </div>
+        </div>
+        <div class="productrelated">
+            <div style="font-size: 10px;" class="productrelatedtop">
+                <h1>Related Products</h1>
+            </div>
+            <div class="productrelatedbottom">
+                <div class="productList" id="productpagedetails"></div>
+            </div>
+        </div>
+        <div class="footer">
+            <div class="footercontent">
+                <div class="footertop">
+                    <img src="photo/Logo Vector.png">
+                    <p style="margin: 0px; font-size: 14px; color: #CFCFCF; line-height: 171%;">We are a residential
+                        interior design firm located in Portland. Our boutique-studio offers more than</p>
+                </div>
+                <div class="footermiddle">
+                    <div class="footermiddletop">
+                        <div class="footer-text">
+                            <h3 style=" margin: 0px; font-size: 16px; color: #FFFFFF;">Services</h3>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Bonus Program</p>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Gift Card</p>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Credit and payment</p>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Service contracts</p>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Non*cash account</p>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Payment</p>
+                        </div>
+                    </div>
+                    <div class="footermiddlebottom">
+                        <div class="footer-text">
+                            <h3 style=" margin: 0px; font-size: 16px; color: #FFFFFF;">Assistance to the buyer</h3>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Find an order</p>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Terms of delivery</p>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Exchange and return of goods</p>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Guarantee</p>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Frequently asked questions</p>
+                        </div>
+                        <div class="footer-text">
+                            <p style="margin: 0px; font-size: 14px; color: #CFCFCF;">Terms of use of the site</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footericons">
+                <div class="socialicon">
+                    <img style="width: 100px; height: 100%;" src="photo/Twitter.png" alt="">
+                </div>
+                <div class="socialicon">
+                    <img style="width: 100px; height: 100%;" src="photo/Facebook.png" alt="">
+                </div>
+                <div class="socialicon">
+                    <img style="width: 100px; height: 100%;" src="photo/Tiktok.png" alt="">
+                </div>
+                <div class="socialicon">
+                    <img style="width: 100px; height: 100%;" src="photo/Instagram.png" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+
+        document.addEventListener("DOMContentLoaded", () => {
+            const urlParams = new URLSearchParams(window.location.search);
+            const productId = urlParams.get('id');
+
+            fetch(`https://fakestoreapi.com/products/${productId}`)
+                .then(res => res.json())
+                .then(product => {
+                    const productphotoDiv = document.getElementById("productphoto");
+                    const img = document.createElement("img");
+                    img.classList.add("productphoto");
+                    img.src = product.image;
+                    productphotoDiv.appendChild(img);
+                    const smallpic = document.getElementById("productphotobottom");
+
+                    for (let i = 0; i < 4; i++) {
+                        const smallimg = document.createElement("img");
+                        smallimg.classList.add("productphotobottom");
+                        smallimg.src = product.image;
+                        smallimg.style.width = "75px";
+                        smallimg.style.height = "66px";
+                        smallimg.style.opacity = "0.5";
+                        smallpic.appendChild(smallimg);
+                    }
+
+                    const categoryElement = document.getElementById("category");
+                    categoryElement.textContent = product.category;
+
+                    const titleElement = document.getElementById("producttitle");
+                    titleElement.textContent = product.title;
+
+                    const priceElement = document.getElementById("productprice");
+                    priceElement.textContent = product.price;
+
+                    const discountElement = document.getElementById("discountprice");
+                    discountElement.textContent = (product.price * 1.10).toFixed(2) + " $";
+
+                    const descriptionElement = document.getElementById("description");
+
+                    const fullDescription = product.description;
+                    const halfLength = Math.floor(fullDescription.length / 2);
+                    const halfDescription = fullDescription.substring(0, halfLength);
+
+                    descriptionElement.textContent = halfDescription + "...";
+
+                    const descriptionElementMain = document.getElementById("descriptionMain");
+                    descriptionElementMain.textContent = product.description;
+
+                    document.getElementById('addToCartBtn').addEventListener('click', () => {
+                        const productId = product.id;
+                        const productTitle = product.title;
+                        const productPrice = product.price;
+                        const productImage = product.image;
+
+                        let cart = JSON.parse(localStorage.getItem('cart')) || {};
+
+                        if (cart[productId]) {
+                            cart[productId].quantity += 1;
+                        }
+                        else {
+                            cart[productId] = {
+                                title: productTitle,
+                                price: productPrice,
+                                quantity: 1,
+                                image: productImage
+                            }
+                        }
+
+                        localStorage.setItem('cart', JSON.stringify(cart));
+
+                        alert(`${productTitle} sepete eklendi!`);
+
+                    })
+
+                })
+                .catch(err => console.error("Ürün yüklenirken hata:", err));
+        });
+    </script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+
+            function loadProducts(limit, containerId) {
+                const container = document.getElementById(containerId);
+                fetch("https://fakestoreapi.com/products")
+                    .then(response => response.json())
+                    .then(data => {
+                        data.slice(0, limit).forEach(product => {
+                            const card = document.createElement("div");
+                            card.classList.add("productcard");
+
+                            card.innerHTML = `
+            <div class="productcardtop">
+              <img src="photo/Like.png" alt="" style="width:32px; height:32px;">
+            </div>
+            <div class="productcardphoto">
+              <img src="${product.image}" alt="${product.title}">
+            </div>
+            <div class="productcarddescription">
+              <h4 style="margin:0px;">${product.title}</h4>
+              <p style="margin:0px; font-size:24px;">$${product.price}</p>
+            </div>
+            <div>
+              <button class="buybutton">Buy Now</button>
+            </div>
+          `;
+
+                            container.appendChild(card);
+
+                            const buyBtn = card.querySelector(".buybutton");
+                            buyBtn.addEventListener("click", () => {
+                                window.location.href = `ProductDetails.html?id=${product.id}`;
+                            });
+                        });
+                    })
+                    .catch(err => console.error("Ürünler yüklenirken hata oluştu:", err));
+            }
+            loadProducts(4, "productpagedetails");
+        });
+    </script>
+</body>
+
+</html>
